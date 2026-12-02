@@ -1,14 +1,14 @@
 <!doctype html>
 <html>
 <head>
-<meta charset='UTF-8'><meta name='viewport' content='width=device-width initial-scale=1'><style type='text/css'>html {overflow-x: initial !important;}</style>
+<meta charset='UTF-8'><meta name='viewport' content='width=device-width, initial-scale=1'><style type='text/css'>html {overflow-x: initial !important;}</style>
 <style type='text/css'  id="style-base">:root { --bg-color: #ffffff; --text-color: #333333; --select-text-bg-color: #B5D6FC; --select-text-font-color: auto; --monospace: "Lucida Console",Consolas,"Courier",monospace; --title-bar-height: 20px; }
 .mac-os-11 { --title-bar-height: 28px; }
 html { font-size: 14px; background-color: var(--bg-color); color: var(--text-color); font-family: "Helvetica Neue", Helvetica, Arial, "Segoe UI Emoji", "SF Pro", sans-serif; -webkit-font-smoothing: antialiased; }
 h1, h2, h3, h4, h5 { white-space: pre-wrap; }
 body { margin: 0px; padding: 0px; height: auto; inset: 0px; font-size: 1rem; line-height: 1.428571; overflow-x: hidden; background: inherit; }
 iframe { margin: auto; }
-a.url { word-break: break-all; }
+.md-url, a.url { word-break: break-all; }
 a:active, a:hover { outline: 0px; }
 .in-text-selection, ::selection { text-shadow: none; background: var(--select-text-bg-color); color: var(--select-text-font-color); }
 #write { margin: 0px auto; height: auto; width: inherit; word-break: normal; overflow-wrap: break-word; position: relative; white-space: normal; overflow-x: visible; padding-top: 36px; }
@@ -26,11 +26,10 @@ body.typora-export { padding-left: 30px; padding-right: 30px; }
 #write li > figure:last-child { margin-bottom: 0.5rem; }
 #write ol, #write ul { position: relative; }
 img { max-width: 100%; vertical-align: middle; image-orientation: from-image; }
+img:not([height]) { height: auto; }
 button, input, select, textarea { color: inherit; font-style: inherit; font-variant-caps: inherit; font-weight: inherit; font-width: inherit; font-size: inherit; line-height: inherit; font-family: inherit; font-size-adjust: inherit; font-kerning: inherit; font-variant-alternates: inherit; font-variant-ligatures: inherit; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-variant-position: inherit; font-variant-emoji: inherit; font-feature-settings: inherit; font-optical-sizing: inherit; font-variation-settings: inherit; }
 input[type="checkbox"], input[type="radio"] { line-height: normal; padding: 0px; }
 *, ::after, ::before { box-sizing: border-box; }
-#write h1, #write h2, #write h3, #write h4, #write h5, #write h6, #write p, #write pre { width: inherit; position: relative; }
-#write svg h1, #write svg h2, #write svg h3, #write svg h4, #write svg h5, #write svg h6, #write svg p { position: static; }
 svg sub, svg sup { position: static; }
 .nodeLabel p { padding-right: 2px; padding-left: 2px; }
 .typora-export .nodeLabel p { padding-right: 0px; padding-left: 0px; }
@@ -69,7 +68,7 @@ div.hr:focus { cursor: none; }
 #write.fences-no-line-wrapping pre { white-space: pre; }
 #write pre.ty-contain-cm { white-space: normal; }
 .CodeMirror-gutters { margin-right: 4px; }
-.md-fences { font-size: 0.9rem; display: block; break-inside: avoid; text-align: left; overflow: visible; white-space: pre; background: inherit; position: relative !important; }
+.md-fences { font-size: 0.9rem; position: relative; display: block; break-inside: avoid; text-align: left; overflow: visible; white-space: pre; background: inherit; }
 .md-fences-adv-panel { width: 100%; margin-top: 10px; text-align: center; padding-top: 0px; padding-bottom: 8px; overflow-x: auto; }
 #write .md-fences.mock-cm { white-space: pre-wrap; }
 .md-fences.md-fences-with-lineno { padding-left: 0px; }
@@ -796,6 +795,6 @@ a.md-toc-inner {
 <title>fun</title>
 </head>
 <body class='typora-export'><div class='typora-export-content'>
-<div id='write'  class=''><h3 id='games'><span>Games</span></h3><ul><li><p><a href='https://neal.fun'><span>https://neal.fun</span></a><span>【games and stuff by Neal】</span></p></li></ul><ul><li><p><a href='https://crzy.site'><span>https://crzy.site</span></a><span> 【Growing collection of absolutely pointless single-page websites. Each one dumber than the last.】</span></p></li></ul><h3 id='switch'><span>Switch</span></h3><ul><li><p><a href='https://www.ns211.com/'><span>https://www.ns211.com/</span></a><span>【ns中文网 - Switch游戏、PC游戏与使用教程】</span></p></li></ul><p>&nbsp;</p></div></div>
+<div id='write'  class=''><h3 id='games'><span>Games</span></h3><ul><li><p><a href='https://neal.fun'><span>https://neal.fun</span></a><span>【games and stuff by Neal】</span></p></li><li><p><a href='https://crzy.site'><span>https://crzy.site</span></a><span> 【Growing collection of absolutely pointless single-page websites. Each one dumber than the last.】</span></p></li><li><p><a href='https://antgames.ai/zh'><span>https://antgames.ai/zh</span></a><span>【Ant Games - 免费原创网页游戏站，免注册免安装、不靠花钱变强，含《战舰工坊》《桥梁压力测试》《流星锤打稻草人》《孤星破暗》】</span></p></li></ul><h3 id='switch'><span>Switch</span></h3><ul><li><p><a href='https://www.ns211.com'><span>https://www.ns211.com</span></a><span>【ns中文网 - Switch游戏、PC游戏与使用教程】</span></p></li></ul></div></div>
 </body>
 </html>
