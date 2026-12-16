@@ -83,6 +83,7 @@
 
 - https://ai-bot.cn/ 【AI 工具集】
 - [https://studyarena.com](https://studyarena.com)【针对同一个问题多模型集成与对比】
+- [https://healthvietnam.com/](https://healthvietnam.com/)【免费循证健康百科与临床计算器，支持中文等8种语言网页工具与免认证医疗MCP】
 
 ### 字帖
 
