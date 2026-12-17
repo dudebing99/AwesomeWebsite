@@ -21,6 +21,7 @@
 ### 音视频剪辑
 
 - [https://filmora.wondershare.com/video-editing-tips/blur-face.html](https://filmora.wondershare.com/video-editing-tips/blur-face.html) 【视频马赛克】
+- [https://www.spokesx.com/tools/video-bitrate-file-size-calculator](https://www.spokesx.com/tools/video-bitrate-file-size-calculator) 【免登录零广告视频码率、BPP、H.264/H.265/VP9/AV1 体积与 FFmpeg 导出计算器】
 
 ### 图片处理
 
