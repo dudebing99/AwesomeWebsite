@@ -28,6 +28,7 @@
 - [https://tinypng.com/](https://tinypng.com/)【图片压缩】
 - [https://docsmall.com/](https://docsmall.com/)【图片压缩】
 - [www.remove.bg/zh](www.remove.bg/zh)【图片背景消除】
+- [https://iapscreenshot.com/](https://iapscreenshot.com/)【在浏览器中检查 App Store 内购审核截图的尺寸、格式和透明度】
 
 ### 定时任务
 
