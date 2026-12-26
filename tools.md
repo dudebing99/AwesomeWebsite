@@ -88,3 +88,9 @@
 ### 字帖
 
 - [https://zitie.xueyuqu.com/](https://zitie.xueyuqu.com/)【免费田字格字帖生成器】
+
+- [https://gradecalculator.top](https://gradecalculator.top/)【GradeCalculator.top - 免费免登录、零 Cookie 的 26 合一在线成绩与 GPA 计算器，支持加权期末目标分、EZ Grader、曲线直方图与高校 GPA 换算】
+
+- [https://spinwheelsocial.com](https://spinwheelsocial.com/)【SpinWheelSocial - 免费免登录 3D 随机抽奖转盘与课堂点名工具，基于 Web Crypto CSPRNG 公平算法，支持 OBS 透明直播源】
+
+- [https://allaitools.app](https://allaitools.app/)【AllAITools - 人工核验来源的免费 AI 工具与替代方案目录，覆盖视频、音频、写作与效率工具，支持免登录检索与 Markdown 端点】
