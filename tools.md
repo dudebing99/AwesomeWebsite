@@ -3,6 +3,7 @@
 - [https://smallpdf.com/cn](https://smallpdf.com/cn) 【PDF 压缩、转换、分割、合并、加密、解密等】
 - [https://smallpdf.com/](https://smallpdf.com/) 【PDF 压缩、转换、分割、合并、加密、解密等】
 - [https://docsmall.com/](https://docsmall.com/)【PDF 压缩、分割、合并】
+- [https://sign.bunnypdf.com/sign-pdf/](https://sign.bunnypdf.com/sign-pdf/)【Bunny Sign：在浏览器中绘制手写签名，放到 PDF 指定位置后保存副本，文件无需上传】
 
 ### 短链接
 
@@ -29,6 +30,7 @@
 - [https://docsmall.com/](https://docsmall.com/)【图片压缩】
 - [www.remove.bg/zh](www.remove.bg/zh)【图片背景消除】
 - [https://iapscreenshot.com/](https://iapscreenshot.com/)【在浏览器中检查 App Store 内购审核截图的尺寸、格式和透明度】
+- [https://bunnycleaner.com/heic-to-jpg/](https://bunnycleaner.com/heic-to-jpg/)【Bunny Cleaner：在浏览器本地将 HEIC 或 HEIF 照片转为 JPG，每次最多 10 张，可打包下载】
 
 ### 定时任务
 
